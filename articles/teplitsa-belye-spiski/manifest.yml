@@ -1,0 +1,24 @@
+schema_version: 1
+article_id: teplitsa-belye-spiski
+license: CC BY 4.0
+charts:
+  - name: belye-spiski-operatory-ru-article
+    title: Две трети сервисов есть лишь у одного-двух операторов
+    subtitle: Число сервисов по тому, сколько из 10 операторов связи включили их в свой белый список; 547 сервисов
+    language: ru
+    source: сверка редакции
+    data_source: whitelist-monitor (usher2/whitelist-data), снимок 10 декабря 2026; сверка редакции
+    source_url: null
+    data_url: null
+    as_of: 2026-12-10
+    caveat: "Операторы: Yota, Билайн, Волна, Летай, МегаФон, МТС, Ростелеком, СберМобайл, Т2, Телетай. Не учтены 64 сервиса со страниц, где оператор не опознан, и 84 сервиса без данных об операторе."
+    files:
+      svg:
+        path: belye-spiski-operatory-ru-article.svg
+        sha256: 98b4c4be20e12dda9492b6d9b93fbe996d704fff66d6b7cc661f2eee59d00379
+      png:
+        path: belye-spiski-operatory-ru-article.png
+        sha256: 64294e51ff2781bece125f591620612b203367f5f6ac2efea25dcdba7c0639cd
+      data:
+        path: belye-spiski-operatory-ru-article.csv
+        sha256: 3d25e99e0c1b5576e1a9c421c029ed1d6156192ded2bea3e0d55c8698d519461

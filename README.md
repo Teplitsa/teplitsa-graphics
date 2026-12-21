@@ -6,6 +6,23 @@
 
 ## Материалы
 
+### [teplitsa-razbor-55](articles/teplitsa-razbor-55/)
+
+2 графика · данные на 2026-12-15
+
+<a href="articles/teplitsa-razbor-55/"><img src="articles/teplitsa-razbor-55/teplitsa-github-cdn-syn-loss-ru-article.png" width="200" alt="Два CDN GitHub потеряли почти 1/5 соединений"></a> <a href="articles/teplitsa-razbor-55/"><img src="articles/teplitsa-razbor-55/teplitsa-pypi-vantage-points-ru-article.png" width="200" alt="В Новосибирске соединения с PyPI ждали в среднем 15 секунд"></a>
+
+- Два CDN GitHub потеряли почти 1/5 соединений
+- В Новосибирске соединения с PyPI ждали в среднем 15 секунд
+
+### [teplitsa-belye-spiski](articles/teplitsa-belye-spiski/)
+
+1 график · данные на 2026-12-10
+
+<a href="articles/teplitsa-belye-spiski/"><img src="articles/teplitsa-belye-spiski/belye-spiski-operatory-ru-article.png" width="200" alt="Две трети сервисов есть лишь у одного-двух операторов"></a>
+
+- Две трети сервисов есть лишь у одного-двух операторов
+
 ### [teplitsa-bpla-shutdowns](articles/teplitsa-bpla-shutdowns/)
 
 6 графиков · данные на 2026-11-22
@@ -29,4 +46,16 @@
 - Как (не) открываются Ozon, Wildberries и «Циан»
 - Как открываются российские сайты за рубежом
 - Как открываются российские сайты за рубежом
+
+### [Медуза](articles/teplitsa-razreshitelnye-spiski/)
+
+5 графиков · данные на 2026-10-29
+
+<a href="articles/teplitsa-razreshitelnye-spiski/"><img src="articles/teplitsa-razreshitelnye-spiski/messengers-max-ru-article.png" width="200" alt="MAX обогнал WhatsApp и Telegram по ежедневной аудитории"></a> <a href="articles/teplitsa-razreshitelnye-spiski/"><img src="articles/teplitsa-razreshitelnye-spiski/mobile-restrictions-map-ru-article.png" width="200" alt="Ограничения мобильного интернета"></a> <a href="articles/teplitsa-razreshitelnye-spiski/"><img src="articles/teplitsa-razreshitelnye-spiski/vpn-downloads-ru-narrow.png" width="200" alt="Скачивания и платные VPN"></a> <a href="articles/teplitsa-razreshitelnye-spiski/"><img src="articles/teplitsa-razreshitelnye-spiski/vpn-who-ru-narrow.png" width="200" alt="Кто пользуется VPN"></a> <a href="articles/teplitsa-razreshitelnye-spiski/"><img src="articles/teplitsa-razreshitelnye-spiski/vpn-why-ru-narrow.png" width="200" alt="Зачем используют VPN"></a>
+
+- MAX обогнал WhatsApp и Telegram по ежедневной аудитории
+- Ограничения мобильного интернета
+- Скачивания и платные VPN
+- Кто пользуется VPN
+- Зачем используют VPN
 

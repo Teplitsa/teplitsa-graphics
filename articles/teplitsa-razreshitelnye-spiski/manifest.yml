@@ -1,0 +1,104 @@
+schema_version: 1
+article_id: teplitsa-razreshitelnye-spiski
+license: CC BY 4.0
+charts:
+  - name: messengers-max-ru-article
+    title: MAX обогнал WhatsApp и Telegram по ежедневной аудитории
+    subtitle: Как россияне пользуются мессенджерами и как рос охват MAX
+    language: ru
+    source: Mediascope Cross Web (Россия, 12+, мобильные устройства и компьютеры)
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-08-31
+    caveat: null
+    files:
+      svg:
+        path: messengers-max-ru-article.svg
+        sha256: 4515b232932215b0e54c8ece2123ed5c8315e682a32ee846076c99d609f2132c
+      png:
+        path: messengers-max-ru-article.png
+        sha256: 5e31a7c14bc093119b90341275810e15ce5be9a8195230bbacbc44a458861865
+      data:
+        path: messengers-max-ru-article.json
+        sha256: d18a1f04471b07f272f3c91ab710563e5875431f8414936cbfaa821a95a89c37
+  - name: mobile-restrictions-map-ru-article
+    title: Ограничения мобильного интернета
+    subtitle: Примеры из сообщений пользователей и СМИ, сентябрь 2025 — октябрь 2026
+    language: ru
+    source: «Медуза», «Коммерсантъ», «Вёрстка», «Фонтанка»
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-10-29
+    caveat: "Это примеры, а не полный перечень мест с ограничениями. Регион закрашен, если ограничения замечали хотя бы в одной его части. Границы регионов: Natural Earth."
+    files:
+      svg:
+        path: mobile-restrictions-map-ru-article.svg
+        sha256: cf42649b937137162b2bc2773adffcef3f8f42c8dd40f7775b7fc0d401eb9084
+      png:
+        path: mobile-restrictions-map-ru-article.png
+        sha256: b0c0d4502048cf12849e9862beadb7b541fed27a192a921f453793cf20c8fda7
+      data:
+        path: mobile-restrictions-map-ru-article.csv
+        sha256: 9c382ee36bafa84cf4ccd79631357cf260da5fbb1dce6cd64152176a15ad964e
+  - name: vpn-downloads-ru-narrow
+    title: Скачивания и платные VPN
+    subtitle: Россия, 2024–2026
+    language: ru
+    source: Digital Budget / Similarweb, данные «Коммерсанта»; Russian Field, апрельский опрос (1 600 респондентов)
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-04-30
+    caveat: null
+    files:
+      svg:
+        path: vpn-downloads-ru-narrow.svg
+        sha256: 637add5887c4dbe632cdd0bc93183a85687cb4679855c49a1bca5f68c442093d
+      png:
+        path: vpn-downloads-ru-narrow.png
+        sha256: 946ce9564f63a091e00f2fbcb330c16a9ea7460108181a40da9548cf42da0c71
+      data:
+        path: vpn-downloads-ru-narrow.json
+        sha256: 7e00b48258042bba2edb80b926615103659f9b8854138486bbff4f88369841aa
+  - name: vpn-who-ru-narrow
+    title: Кто пользуется VPN
+    subtitle: Россия, доля опрошенных
+    language: ru
+    source: Левада-центр, ExtremeScan, Russian Field, ФБК, MAR CONSULT (1 200 респондентов)
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-06-30
+    caveat: Опросы проводились по разным методикам, их результаты не сравниваются между собой напрямую.
+    files:
+      svg:
+        path: vpn-who-ru-narrow.svg
+        sha256: 316951b307da9e94623f10cc8cf0d0465ec06895d4a78f27df95801a53d97ee5
+      png:
+        path: vpn-who-ru-narrow.png
+        sha256: 9ad08a53278fffce205dc038c26245a29e6d477ecb1ff7646f03376e326e5e73
+      data:
+        path: vpn-who-ru-narrow.json
+        sha256: 63229f16cf1f26b7292bfdc4ef344f4fc5dbc23d459133558027086718512eef
+  - name: vpn-why-ru-narrow
+    title: Зачем используют VPN
+    subtitle: Два опроса с разными выборками и вопросами
+    language: ru
+    source: MAR CONSULT, 18–65 лет; «Медуза», опрос читателей из России
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-06-30
+    caveat: null
+    files:
+      svg:
+        path: vpn-why-ru-narrow.svg
+        sha256: 491d05fb9b4cd58965dc877b215bce7e37f97d112f6132d08732d2630d09e0a4
+      png:
+        path: vpn-why-ru-narrow.png
+        sha256: 768f39863f8b946c84c1a7482d85ff30dba250286a928500f9baa458cb077939
+      data:
+        path: vpn-why-ru-narrow.json
+        sha256: ea409a4045b94cc5d770b4f6e97ade0ce9690fd244f84e06622a9abe6c0b0f32

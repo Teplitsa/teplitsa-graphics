@@ -1,0 +1,44 @@
+schema_version: 1
+article_id: teplitsa-razbor-55
+license: CC BY 4.0
+charts:
+  - name: teplitsa-github-cdn-syn-loss-ru-article
+    title: Два CDN GitHub потеряли почти 1/5 соединений
+    subtitle: Попытки TCP-соединения (SYN) к адресам в каждой из четырех сетей CDN GitHub с домашнего ШПД в Санкт-Петербурге, 14–15 декабря 2026 года (UTC)
+    language: ru
+    source: замеры авторов
+    data_source: замеры авторов, 19 ежечасных прогонов
+    source_url: null
+    data_url: null
+    as_of: 2026-12-15
+    caveat: "Сети CDN: 185.199.108.0/24–185.199.111.0/24. Период: 14.12, 22:30 — 15.12, 16:30 UTC. С российских дата-центров и эталонов в ЕС к тем же адресам потерь нет; с этого подключения нет потерь и к github.com и его API."
+    files:
+      svg:
+        path: teplitsa-github-cdn-syn-loss-ru-article.svg
+        sha256: fc183e48536b1edfcdd40ddc5e3d70ef7d18e16101c89aaafe1a34ee11db7df5
+      png:
+        path: teplitsa-github-cdn-syn-loss-ru-article.png
+        sha256: a52754ed957b2f90837b3a54e50455f162cfde3ecbac4677fb84c4897a358808
+      data:
+        path: teplitsa-github-cdn-syn-loss-ru-article.csv
+        sha256: 0916c81a6eaf67ae9eb2baf252060e993d595c61faf8e359acc4ca1a308e5bbc
+  - name: teplitsa-pypi-vantage-points-ru-article
+    title: В Новосибирске соединения с PyPI ждали в среднем 15 секунд
+    subtitle: Проверки доступа к PyPI по точкам замеров, 13–15 декабря 2026 года (UTC)
+    language: ru
+    source: замеры авторов
+    data_source: замеры авторов, ежечасные проверки
+    source_url: null
+    data_url: null
+    as_of: 2026-12-15
+    caveat: "Ответы на TCP — доля попыток соединения, на которые ответили четыре IP-адреса PyPI в CDN Fastly. Pip-подобный клиент перебирает адреса по очереди и ждет на каждом до 15 с, как сам pip. Среднее — медиана. Период: 13.12, 22:30 — 15.12, 16:30 UTC."
+    files:
+      svg:
+        path: teplitsa-pypi-vantage-points-ru-article.svg
+        sha256: e7b1b2b14b5033183e5e44c76e9b1d32734cc130b8a2ded91193d7dd08544e2b
+      png:
+        path: teplitsa-pypi-vantage-points-ru-article.png
+        sha256: 119243d6b268e9e1ddaacc768fdeb68804fd13f8476608fb2e77fe120c274643
+      data:
+        path: teplitsa-pypi-vantage-points-ru-article.csv
+        sha256: 4058a7515c621919d49ed8a2698fa03912205c1bdf4155275826502b41d94c27
