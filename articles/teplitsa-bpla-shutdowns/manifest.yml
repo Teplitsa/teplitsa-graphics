@@ -1,0 +1,124 @@
+schema_version: 1
+article_id: teplitsa-bpla-shutdowns
+license: CC BY 4.0
+charts:
+  - name: drone-geography-ru-article
+    title: Связь видна, только если смешать все регионы
+    subtitle: "Шансы сбоя в сутки после инцидента: все регионы вместе и внутри одного региона, 22.09–22.11.2026"
+    language: ru
+    source: расчёт редакции по приватному набору данных инцидентов
+    data_source: IODA, shutdown.fyi, карта «Монитора Рунета»; расчёт редакции
+    source_url: null
+    data_url: null
+    as_of: 2026-11-22
+    caveat: Инциденты и сбои чаще приходятся на одни и те же регионы. Для всех регионов вместе интервал не считался.
+    files:
+      svg:
+        path: drone-geography-ru-article.svg
+        sha256: 66706fb1317439e0e85b7408f61e00531a2749f16d251263045b07c329959efd
+      png:
+        path: drone-geography-ru-article.png
+        sha256: e4aea58ca36f8cb5e334b52957dc9cea67a99ba80ace59087790719a18f29f1a
+      data:
+        path: drone-geography-ru-article.csv
+        sha256: 4b11906f0ab1a97f2a86313b82f6e03ebe61eed150cba4e6de740a3a8a9710e8
+  - name: drone-map-grid-ru-article
+    title: Отключения отмечены в трёх случаях из четырёх
+    subtitle: Карта «Монитора Рунета», 83 региона по числу суток с отключением, 22.09–22.11.2026
+    language: ru
+    source: карта «Монитора Рунета»
+    data_source: карта «Монитора Рунета» проекта «На связи»
+    source_url: null
+    data_url: null
+    as_of: 2026-11-22
+    caveat: Одна строка соответствует региону. Крыма и Севастополя на карте нет.
+    files:
+      svg:
+        path: drone-map-grid-ru-article.svg
+        sha256: 433a3be81f14aec9aa007042a5e9c9dfedc8d23ef726f0473575b5c8ce214f81
+      png:
+        path: drone-map-grid-ru-article.png
+        sha256: b2e1d6a6ca7a0a6deb8f6e8287ede928db012cc1028c2d66f69395012ff4da87
+      data:
+        path: drone-map-grid-ru-article.csv
+        sha256: 9f11ea7aeefbc79cf8460107db11351df79a0645acefd8b8239be9aa59cae609
+  - name: drone-mo-check-ru-article
+    title: Набор данных сходится со сводками Минобороны
+    subtitle: "22.09–22.11.2026: доля записей, чей регион назван в сводке Минобороны за тот же интервал"
+    language: ru
+    source: расчёт редакции
+    data_source: сводки Минобороны в Telegram; расчёт редакции
+    source_url: null
+    data_url: null
+    as_of: 2026-11-22
+    caveat: Редкие регионы названы меньше чем в половине сводок. Сдвиг на неделю показывает уровень случайных совпадений.
+    files:
+      svg:
+        path: drone-mo-check-ru-article.svg
+        sha256: 00d7101b60c3e63336e1e53fd9e79d1cfb46fb1382410cda8e4b91da34a6a0aa
+      png:
+        path: drone-mo-check-ru-article.png
+        sha256: 779fec52d0c03c0678c964966756a4cba3a5a7b7250f0cf21f62d1d0ba861c57
+      data:
+        path: drone-mo-check-ru-article.csv
+        sha256: 65b026c66a372d6c05117d79eb556a544b2f80d87da002188ae4b62e07fd01c8
+  - name: drone-or-sources-ru-article
+    title: Внутри региона сбоев после военных инцидентов не больше
+    subtitle: Шансы сбоя в сутки после инцидента против других суток того же региона, 95 % интервалы, 22.09–22.11.2026
+    language: ru
+    source: расчёт редакции по приватному набору данных инцидентов
+    data_source: IODA, shutdown.fyi, карта «Монитора Рунета»; расчёт редакции
+    source_url: null
+    data_url: null
+    as_of: 2026-11-22
+    caveat: Если интервал пересекает 1, связь не обнаружена.
+    files:
+      svg:
+        path: drone-or-sources-ru-article.svg
+        sha256: 213fd3ad7fcc584b99778d896da126684200c5d4bc6b715263d3e36fa9198e75
+      png:
+        path: drone-or-sources-ru-article.png
+        sha256: c34e4a0e786bd1d7f68ab1f0886b578f54f87b30bec9afc77219445004ae488f
+      data:
+        path: drone-or-sources-ru-article.csv
+        sha256: 5baa869ddc686d46df705479c9f119c5a89dcdabca33a254c84bb53a336299ca
+  - name: drone-region-scatter-ru-article
+    title: Отключения есть и там, где инцидентов не было
+    subtitle: "22.09–22.11.2026: сутки с инцидентом накануне и сутки с отключением на карте «Монитора Рунета» по регионам"
+    language: ru
+    source: расчёт редакции
+    data_source: карта «Монитора Рунета»; расчёт редакции
+    source_url: null
+    data_url: null
+    as_of: 2026-11-22
+    caveat: Одна точка соответствует региону, крупная точка нескольким регионам с одинаковыми значениями. Крыма и Севастополя на карте нет.
+    files:
+      svg:
+        path: drone-region-scatter-ru-article.svg
+        sha256: 2fcf2d6fb0a37f182b46948f3117e1219727d67deaa444ab42f6476b803d683a
+      png:
+        path: drone-region-scatter-ru-article.png
+        sha256: 7d439934b2c475a7722878f85d39557b7166f165fdda20ff3065bab5f6fbaccb
+      data:
+        path: drone-region-scatter-ru-article.csv
+        sha256: 942e9cdbb701f305fa66b6a326da3e5d56c817391fa7c4722c6da78669e9765c
+  - name: drone-timing-ru-article
+    title: Перед инцидентами сбоев не меньше, чем после них
+    subtitle: Карта «Монитора Рунета», шансы отключения внутри региона, 95 % интервалы, 22.09–22.11.2026
+    language: ru
+    source: расчёт редакции по приватному набору данных инцидентов
+    data_source: карта «Монитора Рунета»; расчёт редакции
+    source_url: null
+    data_url: null
+    as_of: 2026-11-22
+    caveat: Инцидент на следующие сутки не может вызвать сбой. Если интервал пересекает 1, связь не обнаружена.
+    files:
+      svg:
+        path: drone-timing-ru-article.svg
+        sha256: 714cee2c1ce0748e17bef10d11d372470bd1cdf970fcad82a7314256b2f67135
+      png:
+        path: drone-timing-ru-article.png
+        sha256: b4ed27e4aeca77b2ed5bded10a0a619cd4f3af2c7d618e89468146c2e95f7e76
+      data:
+        path: drone-timing-ru-article.csv
+        sha256: b88fe06ca57eb46712fee0a0ef87e2deb8639a78b2b2c1e55b4394f1c44c7d75

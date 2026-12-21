@@ -1,0 +1,13 @@
+site,vantage_point,status
+Ozon,"Хостинг А, Германия",timeout
+Ozon,"Хостинг А, Финляндия",error
+Ozon,"Хостинг Б, Нидерланды",blocked
+Ozon,"Сторонний VPN, Европа",blocked
+Wildberries,"Хостинг А, Германия",timeout
+Wildberries,"Хостинг А, Финляндия",timeout
+Wildberries,"Хостинг Б, Нидерланды",available
+Wildberries,"Сторонний VPN, Европа",available
+«Циан»,"Хостинг А, Германия",timeout
+«Циан»,"Хостинг А, Финляндия",timeout
+«Циан»,"Хостинг Б, Нидерланды",available
+«Циан»,"Сторонний VPN, Европа",available
