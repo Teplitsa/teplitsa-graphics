@@ -1,50 +1,84 @@
 # teplitsa-bpla-shutdowns
 
+[← Все графики](../../README.md)
+
+SVG — для сайта, PNG — для соцсетей и мессенджеров. Ссылки «скачать» сразу скачивают файл.
+
 ## Связь видна, только если смешать все регионы
 
 Шансы сбоя в сутки после инцидента: все регионы вместе и внутри одного региона, 22.09–22.11.2026
 
-- [SVG](drone-geography-ru-article.svg) · [PNG](drone-geography-ru-article.png) · [данные](drone-geography-ru-article.csv)
-- Источник: расчёт редакции по приватному набору данных инцидентов
+![Связь видна, только если смешать все регионы](drone-geography-ru-article.png)
+
+Скачать: [SVG](drone-geography-ru-article.svg?raw=1) · [PNG](drone-geography-ru-article.png?raw=1) · [данные (CSV)](drone-geography-ru-article.csv?raw=1)
+
+- Источник: расчёт редакции по приватному набору данных инцидентов; IODA, shutdown.fyi, карта «Монитора Рунета»; расчёт редакции
 - Данные на 2026-11-22
+- Оговорка: Инциденты и сбои чаще приходятся на одни и те же регионы. Для всех регионов вместе интервал не считался.
+- Имя файла: `drone-geography-ru-article`
 
 ## Отключения отмечены в трёх случаях из четырёх
 
 Карта «Монитора Рунета», 83 региона по числу суток с отключением, 22.09–22.11.2026
 
-- [SVG](drone-map-grid-ru-article.svg) · [PNG](drone-map-grid-ru-article.png) · [данные](drone-map-grid-ru-article.csv)
-- Источник: карта «Монитора Рунета»
+![Отключения отмечены в трёх случаях из четырёх](drone-map-grid-ru-article.png)
+
+Скачать: [SVG](drone-map-grid-ru-article.svg?raw=1) · [PNG](drone-map-grid-ru-article.png?raw=1) · [данные (CSV)](drone-map-grid-ru-article.csv?raw=1)
+
+- Источник: карта «Монитора Рунета»; карта «Монитора Рунета» проекта «На связи»
 - Данные на 2026-11-22
+- Оговорка: Одна строка соответствует региону. Крыма и Севастополя на карте нет.
+- Имя файла: `drone-map-grid-ru-article`
 
 ## Набор данных сходится со сводками Минобороны
 
 22.09–22.11.2026: доля записей, чей регион назван в сводке Минобороны за тот же интервал
 
-- [SVG](drone-mo-check-ru-article.svg) · [PNG](drone-mo-check-ru-article.png) · [данные](drone-mo-check-ru-article.csv)
-- Источник: расчёт редакции
+![Набор данных сходится со сводками Минобороны](drone-mo-check-ru-article.png)
+
+Скачать: [SVG](drone-mo-check-ru-article.svg?raw=1) · [PNG](drone-mo-check-ru-article.png?raw=1) · [данные (CSV)](drone-mo-check-ru-article.csv?raw=1)
+
+- Источник: расчёт редакции; сводки Минобороны в Telegram; расчёт редакции
 - Данные на 2026-11-22
+- Оговорка: Редкие регионы названы меньше чем в половине сводок. Сдвиг на неделю показывает уровень случайных совпадений.
+- Имя файла: `drone-mo-check-ru-article`
 
 ## Внутри региона сбоев после военных инцидентов не больше
 
 Шансы сбоя в сутки после инцидента против других суток того же региона, 95 % интервалы, 22.09–22.11.2026
 
-- [SVG](drone-or-sources-ru-article.svg) · [PNG](drone-or-sources-ru-article.png) · [данные](drone-or-sources-ru-article.csv)
-- Источник: расчёт редакции по приватному набору данных инцидентов
+![Внутри региона сбоев после военных инцидентов не больше](drone-or-sources-ru-article.png)
+
+Скачать: [SVG](drone-or-sources-ru-article.svg?raw=1) · [PNG](drone-or-sources-ru-article.png?raw=1) · [данные (CSV)](drone-or-sources-ru-article.csv?raw=1)
+
+- Источник: расчёт редакции по приватному набору данных инцидентов; IODA, shutdown.fyi, карта «Монитора Рунета»; расчёт редакции
 - Данные на 2026-11-22
+- Оговорка: Если интервал пересекает 1, связь не обнаружена.
+- Имя файла: `drone-or-sources-ru-article`
 
 ## Отключения есть и там, где инцидентов не было
 
 22.09–22.11.2026: сутки с инцидентом накануне и сутки с отключением на карте «Монитора Рунета» по регионам
 
-- [SVG](drone-region-scatter-ru-article.svg) · [PNG](drone-region-scatter-ru-article.png) · [данные](drone-region-scatter-ru-article.csv)
-- Источник: расчёт редакции
+![Отключения есть и там, где инцидентов не было](drone-region-scatter-ru-article.png)
+
+Скачать: [SVG](drone-region-scatter-ru-article.svg?raw=1) · [PNG](drone-region-scatter-ru-article.png?raw=1) · [данные (CSV)](drone-region-scatter-ru-article.csv?raw=1)
+
+- Источник: расчёт редакции; карта «Монитора Рунета»; расчёт редакции
 - Данные на 2026-11-22
+- Оговорка: Одна точка соответствует региону, крупная точка нескольким регионам с одинаковыми значениями. Крыма и Севастополя на карте нет.
+- Имя файла: `drone-region-scatter-ru-article`
 
 ## Перед инцидентами сбоев не меньше, чем после них
 
 Карта «Монитора Рунета», шансы отключения внутри региона, 95 % интервалы, 22.09–22.11.2026
 
-- [SVG](drone-timing-ru-article.svg) · [PNG](drone-timing-ru-article.png) · [данные](drone-timing-ru-article.csv)
-- Источник: расчёт редакции по приватному набору данных инцидентов
+![Перед инцидентами сбоев не меньше, чем после них](drone-timing-ru-article.png)
+
+Скачать: [SVG](drone-timing-ru-article.svg?raw=1) · [PNG](drone-timing-ru-article.png?raw=1) · [данные (CSV)](drone-timing-ru-article.csv?raw=1)
+
+- Источник: расчёт редакции по приватному набору данных инцидентов; карта «Монитора Рунета»; расчёт редакции
 - Данные на 2026-11-22
+- Оговорка: Инцидент на следующие сутки не может вызвать сбой. Если интервал пересекает 1, связь не обнаружена.
+- Имя файла: `drone-timing-ru-article`
 
