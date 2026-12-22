@@ -23,6 +23,19 @@
 
 - Две трети сервисов есть лишь у одного-двух операторов
 
+### [Советы по информационной безопасности по материалам Теплицы, 2025–2026](articles/teplitsa-sovety-infobez/)
+
+6 графиков · данные на 2026-12-01
+
+<a href="articles/teplitsa-sovety-infobez/"><img src="articles/teplitsa-sovety-infobez/sovety-granica-ru-narrow.png" width="200" alt="Через границу везите «чистый» телефон"></a> <a href="articles/teplitsa-sovety-infobez/"><img src="articles/teplitsa-sovety-infobez/sovety-ii-ru-narrow.png" width="200" alt="Чат с ИИ хранится как документ"></a> <a href="articles/teplitsa-sovety-infobez/"><img src="articles/teplitsa-sovety-infobez/sovety-messendzhery-ru-narrow.png" width="200" alt="Код из SMS не нужен никакой «поддержке»"></a> <a href="articles/teplitsa-sovety-infobez/"><img src="articles/teplitsa-sovety-infobez/sovety-paroli-ru-narrow.png" width="200" alt="Пароль защищает длина, а не спецсимволы"></a> <a href="articles/teplitsa-sovety-infobez/"><img src="articles/teplitsa-sovety-infobez/sovety-sertifikat-ru-narrow.png" width="200" alt="Корень Минцифры — не в основную систему"></a> <a href="articles/teplitsa-sovety-infobez/"><img src="articles/teplitsa-sovety-infobez/sovety-shatdaun-ru-narrow.png" width="200" alt="К отключению интернета готовятся до него"></a>
+
+- Через границу везите «чистый» телефон
+- Чат с ИИ хранится как документ
+- Код из SMS не нужен никакой «поддержке»
+- Пароль защищает длина, а не спецсимволы
+- Корень Минцифры — не в основную систему
+- К отключению интернета готовятся до него
+
 ### [teplitsa-bpla-shutdowns](articles/teplitsa-bpla-shutdowns/)
 
 6 графиков · данные на 2026-11-22

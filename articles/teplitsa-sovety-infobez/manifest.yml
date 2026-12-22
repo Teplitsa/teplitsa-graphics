@@ -1,0 +1,124 @@
+schema_version: 1
+article_id: teplitsa-sovety-infobez
+license: CC BY 4.0
+charts:
+  - name: sovety-granica-ru-narrow
+    title: Через границу везите «чистый» телефон
+    subtitle: Пять советов, как подготовить смартфон к пересечению границы России
+    language: ru
+    source: "Теплица социальных технологий, «Инструкция для пересечения границы РФ: как подготовить свой смартфон»"
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2025-12-09
+    caveat: null
+    files:
+      svg:
+        path: sovety-granica-ru-narrow.svg
+        sha256: 434f7c72c46859bd71726f5b79641e62af50b402cf8a9440ccaf2a73a3ed0fb4
+      png:
+        path: sovety-granica-ru-narrow.png
+        sha256: 7e351b4975e52ece04f6a0eaa5ea28568ba93f89a5d03ea0009a45a93a107715
+      data:
+        path: sovety-granica-ru-narrow.csv
+        sha256: dd44c4a552b4af23dd4c30276b3b2de69b405092dd806317423d912bbf2c7186
+  - name: sovety-ii-ru-narrow
+    title: Чат с ИИ хранится как документ
+    subtitle: Шесть советов, как пользоваться ИИ-сервисами без утечек
+    language: ru
+    source: Теплица, «Как использовать ИИ так, чтобы потом не было больно» и «Что не стоит писать в чат с ИИ?» больно» и «Что не стоит писать в чат с ИИ?»
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-01
+    caveat: null
+    files:
+      svg:
+        path: sovety-ii-ru-narrow.svg
+        sha256: 4ea8197a1a3a4dc505b16c67a39bd10d9a069487209dbfcb6e63431e4b3f568f
+      png:
+        path: sovety-ii-ru-narrow.png
+        sha256: 04d830b7c7c04538b0223ca9e66015af3857a745db6ad6285fdc2f8c4c0fc362
+      data:
+        path: sovety-ii-ru-narrow.csv
+        sha256: 303d92a537388ef7ed113870c91615e55e8562cfd759be5bffd96716c5845d2d
+  - name: sovety-messendzhery-ru-narrow
+    title: Код из SMS не нужен никакой «поддержке»
+    subtitle: Шесть советов по защите Telegram, Signal и Proton от взлома
+    language: ru
+    source: Теплица социальных технологий, «Как активистов взламывают в Telegram, Signal и Proton»
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2025-06-06
+    caveat: Статья опубликована 6 июня 2025 года и дополнена в мае 2026 года.
+    files:
+      svg:
+        path: sovety-messendzhery-ru-narrow.svg
+        sha256: 0db9e2b52044934b8df89bf5f7bfb277d471d04c56d113f607e9597b42cae967
+      png:
+        path: sovety-messendzhery-ru-narrow.png
+        sha256: 5133a19a54e1be893fba37fe56fca7f6a073619b702a2c5288ec5ca2853f8d0f
+      data:
+        path: sovety-messendzhery-ru-narrow.csv
+        sha256: e1846c43bf37d3a59e00889e368b84bddea5e16bfe2c8d31911cd175f59a2418
+  - name: sovety-paroli-ru-narrow
+    title: Пароль защищает длина, а не спецсимволы
+    subtitle: Пять советов о паролях и входе в аккаунты
+    language: ru
+    source: Теплица социальных технологий, «Как придумывать надёжные пароли и больше их не забывать»
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2025-12-09
+    caveat: null
+    files:
+      svg:
+        path: sovety-paroli-ru-narrow.svg
+        sha256: 19e47bc62a437ed862360422a224714e57eecbeb8f39652c7d54ce36ca8c0496
+      png:
+        path: sovety-paroli-ru-narrow.png
+        sha256: 0637704f40c2100f703af7a9323b777a86ad8eed547957290e12892c71b21f5b
+      data:
+        path: sovety-paroli-ru-narrow.csv
+        sha256: d5ee52d9afe619d33e6931ca134d0d008f19709f5f5c304fe412777a2fe7c938
+  - name: sovety-sertifikat-ru-narrow
+    title: Корень Минцифры — не в основную систему
+    subtitle: Пять способов зайти на сайт с российским сертификатом и сохранить остальной трафик в тайне свой трафик
+    language: ru
+    source: Теплица социальных технологий, «Как быть, если без российского сертификата никак? Девять вариантов»
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-09-11
+    caveat: Владелец корневого сертификата может выпустить сертификат для любого сайта и читать трафик без предупреждения браузера.
+    files:
+      svg:
+        path: sovety-sertifikat-ru-narrow.svg
+        sha256: 53773133cd4669bad53364164c5b2e863c4f1e9acb33d117813005267e470ee9
+      png:
+        path: sovety-sertifikat-ru-narrow.png
+        sha256: d2241caa52aca5ae0b9ecf08fe2164eec8c36b45259295ca8afcc070069e8111
+      data:
+        path: sovety-sertifikat-ru-narrow.csv
+        sha256: 9b2e112173c6d19c6798255913b8b12b986763bccd5074b2826c3980c473ef34
+  - name: sovety-shatdaun-ru-narrow
+    title: К отключению интернета готовятся до него
+    subtitle: Пять шагов, которые стоит сделать, пока связь работает
+    language: ru
+    source: Теплица социальных технологий, «Как подготовиться к интернет-шатдауну»
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-03-13
+    caveat: null
+    files:
+      svg:
+        path: sovety-shatdaun-ru-narrow.svg
+        sha256: 7764a961abb08f496fb4a680edbcff1696a707454a7872a6156a181943185d72
+      png:
+        path: sovety-shatdaun-ru-narrow.png
+        sha256: 6838add59d45ebf4be1283b90feff186ffe847b5839d3f4a153908570535dcd1
+      data:
+        path: sovety-shatdaun-ru-narrow.csv
+        sha256: e968a03008c7d458753ef23686fa85f794bccf869ca585d3392194e110299172
