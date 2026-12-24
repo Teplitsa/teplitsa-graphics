@@ -1,0 +1,24 @@
+schema_version: 1
+article_id: teplitsa-telegramstars
+license: CC BY 4.0
+charts:
+  - name: telegram-stars-prigovory-ru-article
+    title: Восемь лет колонии за «звёзды» на 293 рубля
+    subtitle: "Известные уголовные дела за платные реакции в Telegram: сроки и суммы"
+    language: ru
+    source: «Поддержка политзаключённых. Мемориал», «ОВД-Инфо»
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-24
+    caveat: 12 дел — подсчёт «Мемориала» на 9 декабря 2026 года. О приговоре к 15 годам сообщили 21 декабря, он может относиться к одному из этих дел. Суммы известны только в пяти делах. В деле Пылаева «Мемориал» предполагает, что речь о «звёздах».
+    files:
+      svg:
+        path: telegram-stars-prigovory-ru-article.svg
+        sha256: f16de1d592e3383d0e63d8e6fbcc7d4a6c789c6841da45a5c044ac4e0515fc21
+      png:
+        path: telegram-stars-prigovory-ru-article.png
+        sha256: 938d241777db5bc018a86101f42a11426d410dfd5401f6c540b6b01f02339a03
+      data:
+        path: telegram-stars-prigovory-ru-article.csv
+        sha256: 36d5352c1246a29dafac9d6552d84cad491d4064a4712cc35cf76d6e84f148cc

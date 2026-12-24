@@ -6,6 +6,14 @@
 
 ## Материалы
 
+### [Чем опасны платные «звёзды» в Telegram?](articles/teplitsa-telegramstars/)
+
+1 график · данные на 2026-12-24
+
+<a href="articles/teplitsa-telegramstars/"><img src="articles/teplitsa-telegramstars/telegram-stars-prigovory-ru-article.png" width="200" alt="Восемь лет колонии за «звёзды» на 293 рубля"></a>
+
+- Восемь лет колонии за «звёзды» на 293 рубля
+
 ### [«Википедию» блокируют раз в два часа](articles/teplitsa-razbor-57-wikipedia/)
 
 1 график · данные на 2026-12-23
