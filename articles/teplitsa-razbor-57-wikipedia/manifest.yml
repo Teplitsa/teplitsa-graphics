@@ -1,0 +1,24 @@
+schema_version: 1
+article_id: teplitsa-razbor-57-wikipedia
+license: CC BY 4.0
+charts:
+  - name: wikimedia-domains-sni-ip-ru-article
+    title: Вместе с «Википедией» стала пропадать и Wikidata
+    subtitle: Доля запросов к доменам Wikimedia, которые не прошли во время блокировок
+    language: ru
+    source: замеры Теплицы
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-23
+    caveat: Российские дата-центры, IPv4. Время — UTC. SNI — имя сайта, которое браузер передает в начале соединения. У остальных пяти проверенных доменов Wikimedia при блокировке по IP-адресу не проходит от 71 до 80 % запросов.
+    files:
+      svg:
+        path: wikimedia-domains-sni-ip-ru-article.svg
+        sha256: 2f107a95f8cd4a20407622721bd4eea88372d9e6e752a748415e56fed90a8ea6
+      png:
+        path: wikimedia-domains-sni-ip-ru-article.png
+        sha256: b0f3ffaa13edd1203e059fc8f5b50a1f5c3e473778136d9dd66104b9e9cd0d23
+      data:
+        path: wikimedia-domains-sni-ip-ru-article.csv
+        sha256: fe4efd25d881ce67f70fdceca426ee8f0b53f12e98ec9dfb8251922cfcaf8b02

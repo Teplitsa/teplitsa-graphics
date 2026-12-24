@@ -6,6 +6,14 @@
 
 ## Материалы
 
+### [«Википедию» блокируют раз в два часа](articles/teplitsa-razbor-57-wikipedia/)
+
+1 график · данные на 2026-12-23
+
+<a href="articles/teplitsa-razbor-57-wikipedia/"><img src="articles/teplitsa-razbor-57-wikipedia/wikimedia-domains-sni-ip-ru-article.png" width="200" alt="Вместе с «Википедией» стала пропадать и Wikidata"></a>
+
+- Вместе с «Википедией» стала пропадать и Wikidata
+
 ### [teplitsa-razbor-55](articles/teplitsa-razbor-55/)
 
 2 графика · данные на 2026-12-15
